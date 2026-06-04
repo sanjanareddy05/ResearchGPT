@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+.git/
+vector_db/
+.env
+*.pyc

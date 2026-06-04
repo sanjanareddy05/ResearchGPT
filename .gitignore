@@ -1,0 +1,5 @@
+venv/
+vector_db/
+.env
+__pycache__/
+*.pyc
