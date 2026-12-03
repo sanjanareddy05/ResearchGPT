@@ -1,0 +1,33 @@
+[
+  {
+    "question": "How does Study Of Deep Learning And Its Applications define deep learning?",
+    "expected_answer": "It describes deep learning as machine learning that models high-level abstractions using architectures composed of multiple nonlinear transformations.",
+    "relevant_document_ids": ["6f8d9ad28dc539d53717e3a0d6cb9ff6261bbf4b183edd88150eb9316a90650a"],
+    "relevant_pages": [2],
+    "relevant_chunk_ids": ["6f8d9ad28dc539d53717e3a0d6cb9ff6261bbf4b183edd88150eb9316a90650a:2:0"]
+  },
+  {
+    "question": "Which neural network architectures does Study Of Deep Learning and Its Applications list as common architectures?",
+    "expected_answer": "It lists convolutional neural networks, recurrent neural networks, and fully connected networks.",
+    "relevant_document_ids": ["6f8d9ad28dc539d53717e3a0d6cb9ff6261bbf4b183edd88150eb9316a90650a"],
+    "relevant_pages": [2],
+    "relevant_chunk_ids": ["6f8d9ad28dc539d53717e3a0d6cb9ff6261bbf4b183edd88150eb9316a90650a:2:1"]
+  },
+  {
+    "question": "What do CNNs detect in images according to A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+    "expected_answer": "Learnable convolutional filters detect local patterns or features in input images; pooling layers downsample those features.",
+    "relevant_document_ids": ["2112f6dd50950e4276b7bd92d4561483776cd7819fe68ebfce007fda1f538069"],
+    "relevant_pages": [5],
+    "relevant_chunk_ids": [
+      "2112f6dd50950e4276b7bd92d4561483776cd7819fe68ebfce007fda1f538069:5:0",
+      "2112f6dd50950e4276b7bd92d4561483776cd7819fe68ebfce007fda1f538069:5:1"
+    ]
+  },
+  {
+    "question": "How do autoencoders represent input data in A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+    "expected_answer": "An encoder compresses input into a lower-dimensional latent representation, and a decoder reconstructs the original input from that representation.",
+    "relevant_document_ids": ["2112f6dd50950e4276b7bd92d4561483776cd7819fe68ebfce007fda1f538069"],
+    "relevant_pages": [6],
+    "relevant_chunk_ids": ["2112f6dd50950e4276b7bd92d4561483776cd7819fe68ebfce007fda1f538069:6:2"]
+  }
+]

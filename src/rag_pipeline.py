@@ -1,13 +1,6 @@
-from langchain_community.vectorstores import FAISS
-from langchain_huggingface import HuggingFaceEmbeddings
+from src.knowledge_base import KnowledgeBase
 
-def load_vector_store():
-    embeddings = HuggingFaceEmbeddings(
-        model_name="sentence-transformers/all-MiniLM-L6-v2"
-    )
 
-    return FAISS.load_local(
-        "vector_db",
-        embeddings,
-        allow_dangerous_deserialization=True
-    )
+def load_vector_store() -> KnowledgeBase:
+    """Load the JSON/FAISS knowledge base without deserializing legacy pickle indexes."""
+    return KnowledgeBase()

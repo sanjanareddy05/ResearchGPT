@@ -1,0 +1,237 @@
+{
+  "created_at_utc": "2026-12-03T17:27:31.819214+00:00",
+  "dataset_size": 4,
+  "top_k": 5,
+  "candidate_count": 20,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "sentence_transformers_version": "5.5.1",
+  "embedding_device": "cpu",
+  "cross_encoder_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "cross_encoder_weights_source": "local cache/path",
+  "documents": [
+    {
+      "document_id": "6f8d9ad28dc539d53717e3a0d6cb9ff6261bbf4b183edd88150eb9316a90650a",
+      "filename": "IJCRT2410550.pdf",
+      "sha256": "6f8d9ad28dc539d53717e3a0d6cb9ff6261bbf4b183edd88150eb9316a90650a",
+      "page_count": 4,
+      "chunk_count": 12,
+      "status": "ready"
+    },
+    {
+      "document_id": "2112f6dd50950e4276b7bd92d4561483776cd7819fe68ebfce007fda1f538069",
+      "filename": "IJCRT2506586.pdf",
+      "sha256": "2112f6dd50950e4276b7bd92d4561483776cd7819fe68ebfce007fda1f538069",
+      "page_count": 8,
+      "chunk_count": 39,
+      "status": "ready"
+    }
+  ],
+  "chunk_count": 51,
+  "dataset_sha256": "b1d3bd66984d7e0816577b7ca66788e23fa0bde42853640f0b5356ff68c30118",
+  "limitations": [
+    "Only four manually labeled questions from two local papers.",
+    "Relevance is exact chunk-ID matching; no graded relevance.",
+    "Warm-up/model-load time is reported separately from per-query retrieval latency.",
+    "Answer correctness, faithfulness, citation accuracy, and generation latency were not measured."
+  ],
+  "summary": {
+    "bm25": {
+      "precision@5": 0.2,
+      "recall@5": 0.75,
+      "hit_rate@5": 0.75,
+      "mrr": 0.5,
+      "ndcg@5": 0.5637450683938239,
+      "mean_retrieval_latency_seconds": 0.012524725003459025,
+      "warmup_seconds_excluded": 0.016037000001233537
+    },
+    "dense": {
+      "precision@5": 0.25,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0,
+      "mean_retrieval_latency_seconds": 0.018999849999090657,
+      "warmup_seconds_excluded": 11.895397699998284
+    },
+    "hybrid": {
+      "precision@5": 0.2,
+      "recall@5": 0.75,
+      "hit_rate@5": 0.75,
+      "mrr": 0.75,
+      "ndcg@5": 0.75,
+      "mean_retrieval_latency_seconds": 0.021081474998936756,
+      "warmup_seconds_excluded": 0.016637000000628177
+    },
+    "hybrid_rerank": {
+      "precision@5": 0.2,
+      "recall@5": 0.875,
+      "hit_rate@5": 1.0,
+      "mrr": 0.8333333333333334,
+      "ndcg@5": 0.7782867981913646,
+      "mean_retrieval_latency_seconds": 1.3736764249988482,
+      "warmup_seconds_excluded": 1.6329765000045882
+    }
+  },
+  "per_question": [
+    {
+      "strategy": "bm25",
+      "question": "How does Study Of Deep Learning And Its Applications define deep learning?",
+      "retrieval_latency_seconds": 0.011442200004239567,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "hit_rate@5": 0.0,
+      "mrr": 0.0,
+      "ndcg@5": 0.0
+    },
+    {
+      "strategy": "bm25",
+      "question": "Which neural network architectures does Study Of Deep Learning and Its Applications list as common architectures?",
+      "retrieval_latency_seconds": 0.012540400006400887,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "strategy": "bm25",
+      "question": "What do CNNs detect in images according to A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+      "retrieval_latency_seconds": 0.013114100001985207,
+      "precision@5": 0.4,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 0.5,
+      "ndcg@5": 0.6240505200038379
+    },
+    {
+      "strategy": "bm25",
+      "question": "How do autoencoders represent input data in A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+      "retrieval_latency_seconds": 0.01300220000121044,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 0.5,
+      "ndcg@5": 0.6309297535714575
+    },
+    {
+      "strategy": "dense",
+      "question": "How does Study Of Deep Learning And Its Applications define deep learning?",
+      "retrieval_latency_seconds": 0.016628199999104254,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "strategy": "dense",
+      "question": "Which neural network architectures does Study Of Deep Learning and Its Applications list as common architectures?",
+      "retrieval_latency_seconds": 0.022408500000892673,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "strategy": "dense",
+      "question": "What do CNNs detect in images according to A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+      "retrieval_latency_seconds": 0.01939709999714978,
+      "precision@5": 0.4,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "strategy": "dense",
+      "question": "How do autoencoders represent input data in A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+      "retrieval_latency_seconds": 0.01756559999921592,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "strategy": "hybrid",
+      "question": "How does Study Of Deep Learning And Its Applications define deep learning?",
+      "retrieval_latency_seconds": 0.020966399999451824,
+      "precision@5": 0.0,
+      "recall@5": 0.0,
+      "hit_rate@5": 0.0,
+      "mrr": 0.0,
+      "ndcg@5": 0.0
+    },
+    {
+      "strategy": "hybrid",
+      "question": "Which neural network architectures does Study Of Deep Learning and Its Applications list as common architectures?",
+      "retrieval_latency_seconds": 0.021358099998906255,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "strategy": "hybrid",
+      "question": "What do CNNs detect in images according to A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+      "retrieval_latency_seconds": 0.022141599998576567,
+      "precision@5": 0.4,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "strategy": "hybrid",
+      "question": "How do autoencoders represent input data in A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+      "retrieval_latency_seconds": 0.019859799998812377,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "strategy": "hybrid_rerank",
+      "question": "How does Study Of Deep Learning And Its Applications define deep learning?",
+      "retrieval_latency_seconds": 1.2363432999991346,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 0.3333333333333333,
+      "ndcg@5": 0.5
+    },
+    {
+      "strategy": "hybrid_rerank",
+      "question": "Which neural network architectures does Study Of Deep Learning and Its Applications list as common architectures?",
+      "retrieval_latency_seconds": 1.5179647999975714,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    },
+    {
+      "strategy": "hybrid_rerank",
+      "question": "What do CNNs detect in images according to A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+      "retrieval_latency_seconds": 1.3551152999934857,
+      "precision@5": 0.2,
+      "recall@5": 0.5,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 0.6131471927654584
+    },
+    {
+      "strategy": "hybrid_rerank",
+      "question": "How do autoencoders represent input data in A Comprehensive Review of Deep Learning's Techniques and Its Applications?",
+      "retrieval_latency_seconds": 1.3852823000052013,
+      "precision@5": 0.2,
+      "recall@5": 1.0,
+      "hit_rate@5": 1.0,
+      "mrr": 1.0,
+      "ndcg@5": 1.0
+    }
+  ]
+}

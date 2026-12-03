@@ -1,0 +1,17 @@
+strategy,question,retrieval_latency_seconds,precision@5,recall@5,hit_rate@5,mrr,ndcg@5
+bm25,How does Study Of Deep Learning And Its Applications define deep learning?,0.011442200004239567,0.0,0.0,0.0,0.0,0.0
+bm25,Which neural network architectures does Study Of Deep Learning and Its Applications list as common architectures?,0.012540400006400887,0.2,1.0,1.0,1.0,1.0
+bm25,What do CNNs detect in images according to A Comprehensive Review of Deep Learning's Techniques and Its Applications?,0.013114100001985207,0.4,1.0,1.0,0.5,0.6240505200038379
+bm25,How do autoencoders represent input data in A Comprehensive Review of Deep Learning's Techniques and Its Applications?,0.01300220000121044,0.2,1.0,1.0,0.5,0.6309297535714575
+dense,How does Study Of Deep Learning And Its Applications define deep learning?,0.016628199999104254,0.2,1.0,1.0,1.0,1.0
+dense,Which neural network architectures does Study Of Deep Learning and Its Applications list as common architectures?,0.022408500000892673,0.2,1.0,1.0,1.0,1.0
+dense,What do CNNs detect in images according to A Comprehensive Review of Deep Learning's Techniques and Its Applications?,0.01939709999714978,0.4,1.0,1.0,1.0,1.0
+dense,How do autoencoders represent input data in A Comprehensive Review of Deep Learning's Techniques and Its Applications?,0.01756559999921592,0.2,1.0,1.0,1.0,1.0
+hybrid,How does Study Of Deep Learning And Its Applications define deep learning?,0.020966399999451824,0.0,0.0,0.0,0.0,0.0
+hybrid,Which neural network architectures does Study Of Deep Learning and Its Applications list as common architectures?,0.021358099998906255,0.2,1.0,1.0,1.0,1.0
+hybrid,What do CNNs detect in images according to A Comprehensive Review of Deep Learning's Techniques and Its Applications?,0.022141599998576567,0.4,1.0,1.0,1.0,1.0
+hybrid,How do autoencoders represent input data in A Comprehensive Review of Deep Learning's Techniques and Its Applications?,0.019859799998812377,0.2,1.0,1.0,1.0,1.0
+hybrid_rerank,How does Study Of Deep Learning And Its Applications define deep learning?,1.2363432999991346,0.2,1.0,1.0,0.3333333333333333,0.5
+hybrid_rerank,Which neural network architectures does Study Of Deep Learning and Its Applications list as common architectures?,1.5179647999975714,0.2,1.0,1.0,1.0,1.0
+hybrid_rerank,What do CNNs detect in images according to A Comprehensive Review of Deep Learning's Techniques and Its Applications?,1.3551152999934857,0.2,0.5,1.0,1.0,0.6131471927654584
+hybrid_rerank,How do autoencoders represent input data in A Comprehensive Review of Deep Learning's Techniques and Its Applications?,1.3852823000052013,0.2,1.0,1.0,1.0,1.0

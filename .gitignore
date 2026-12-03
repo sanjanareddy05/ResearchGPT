@@ -3,3 +3,7 @@ vector_db/
 .env
 __pycache__/
 *.pyc
+vector_db_v2/
+data/documents.json
+data/papers/*
+!.gitkeep
